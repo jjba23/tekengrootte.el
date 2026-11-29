@@ -4,7 +4,7 @@
 #+language: en
 #+options: toc:2
 
-[[https://jointhefreeworld.org/ggg/dist/emacs-lisp.svg]] [[https://jointhefreeworld.org/ggg/dist/license-mit.svg]] [[https://github.com/jjba23/tekengrootte.el/actions/workflows/check.yml][https://github.com/jjba23/tekengrootte.el/actions/workflows/check.yml/badge.svg]]
+[[./badges/emacs-lisp.svg]] [[https://github.com/jjba23/tekengrootte.el/actions/workflows/check.yml][https://github.com/jjba23/tekengrootte.el/actions/workflows/check.yml/badge.svg]] [[./badges/license-mit.svg]]
 
 #+attr_html: :width 160 :alt tekengrootte.el logo
 [[file:logo.svg]]
