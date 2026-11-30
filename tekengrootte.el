@@ -5,7 +5,7 @@
 
 ;;; Author: Josep Bigorra <jjbigorra@gmail.com>
 ;;; Maintainer: Josep Bigorra <jjbigorra@gmail.com>
-;;; Version: 0.4.6
+;;; Version: 0.4.7
 ;;; Package-Requires: ((emacs "25.1"))
 ;;; Keywords: faces, convenience
 ;;; URL: https://github.com/jjba23/tekengrootte.el
@@ -269,6 +269,8 @@ the current scale untouched."
 
 ;;; History:
 
+;;; 0.4.7  Continuous integration: every pull request now runs the suite on
+;;; Byggsteg, so a branch is judged before it lands rather than after it.
 ;;; 0.4.6  Wear the crystal-glass badges of ggg 2.4.0: a plate lit from
 ;;; behind, rounded into a capsule and rimmed with a bright hairline.
 ;;; 0.4.0  Relicense to MIT, add the increase and decrease commands, run the
