@@ -16,7 +16,7 @@
 #
 
 Name:           emacs-tekengrootte
-Version:        0.4.8
+Version:        0.4.9
 Release:        0
 Summary:        Proportionally scaled face sizes for Emacs
 License:        MIT
@@ -49,5 +49,7 @@ emacs -Q --batch -L . -L test -l test/tekengrootte-tests.el -f ert-run-tests-bat
 %{_datadir}/emacs/site-lisp/tekengrootte.elc
 
 %changelog
+* Mon Dec 07 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.4.9
+- Keep the release ritual in step with the other projects.
 * Mon Nov 30 2026 Josep Bigorra <jjbigorra@gmail.com> - 0.4.8
 - The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.

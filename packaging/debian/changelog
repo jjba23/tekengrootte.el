@@ -1,3 +1,9 @@
+elpa-tekengrootte (0.4.9-1) unstable; urgency=medium
+
+  * Keep the release ritual in step with the other projects.
+
+ -- Josep Bigorra <jjbigorra@gmail.com>  Mon, 07 Dec 2026 17:46:13 +0100
+
 elpa-tekengrootte (0.4.8-1) unstable; urgency=medium
 
   * The release logic is one ritual, the same in every project: `maak release' writes the copies, the notes, the commit, the tag, the push and the release on the forge.
